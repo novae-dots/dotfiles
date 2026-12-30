@@ -151,7 +151,7 @@ FEATURES=(
     "camera|Camera alerts|Says in the notch when an app starts using the camera|inotify-tools||inotify-tools"
     "desktop|Desktop links|Opening links, and notifications from scripts|xdg-utils libnotify||xdg-utils libnotify"
     "fonts|Extra fonts|Rubik and Cascadia Code Nerd Font|ttf-cascadia-code-nerd|ttf-rubik-vf|google-rubik-fonts cascadia-code-nf-fonts"
-    "builds|Build watcher|Follows a GitHub repository's deploys in the notch and the builds card|github-cli||gh"
+    "builds|GitHub build watcher|Follows a GitHub repository's deploys in the notch and the builds card|github-cli||gh"
     "updates|System updater|Checks for system updates, and takes a Btrfs snapshot first where snapper is set up|pacman-contrib snapper||snapper"
 )
 
